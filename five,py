@@ -1,0 +1,10 @@
+
+# Step 1: Import the os module
+import os
+
+# Step 2: Get the contents of the current directory
+contents = os.listdir()
+
+# Step 3: Print all the files and folders
+for item in contents:
+    print(item)
