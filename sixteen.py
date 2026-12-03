@@ -1,0 +1,10 @@
+fruits = []
+user1 = input("Enter Favourite Fruit :")
+fruits.append(user1)
+user2 = input("Enter Favourite Fruit :")
+fruits.append(user2)
+user3 = input("Enter Favourite Fruit :")
+fruits.append(user3)
+user4 = input("Enter Favourite Fruit :")
+fruits.append(user4)
+print(fruits)
